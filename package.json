@@ -1,0 +1,66 @@
+{
+  "name": "fastify-snippets-for-vscode",
+  "version": "0.0.6",
+  "displayName": "The Ultimate Fastify Snippets (Version 0.0.5)",
+  "description": "Make your Fastify development faster and easier with this extension",
+  "publisher": "EstevamSouza",
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  },
+  "engines": {
+    "vscode": "^1.40.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "author": {
+    "email": "estevamsouzalaureth@gmail.com",
+    "name": "Estevam Souza",
+    "url": "https://github.com/estevam5s"
+  },
+  "homepage": "https://github.com/estevam5s/fastify-snippets-for-vscode#readme",
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "preview": false,
+  "capabilities": {
+    "virtualWorkspaces": true,
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "bugs": {
+    "url": "https://github.com/estevam5s/fastify-snippets-for-vscode/issues"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "javascript",
+        "path": "./snippets/snippets-js.json"
+      },
+      {
+        "language": "typescript",
+        "path": "./snippets/snippets-ts.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/fastify-snippets-for-vscode.git"
+  },
+  "keywords": [
+    "vscode",
+    "vscode-snippet",
+    "snippet",
+    "snippets",
+    "fastify",
+    "productivity"
+  ],
+  "license": "MIT",
+  "icon": "assets/icon.png"
+}
